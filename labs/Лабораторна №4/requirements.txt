@@ -1,0 +1,10 @@
+requests
+colorama
+beautifulsoup4
+pillow
+faker
+pandas
+numpy
+matplotlib
+jinja2
+psutil
